@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beverage Order</title>
+  <link rel="stylesheet" href="order.css">
+</head>
+<body>
+  <div class="page-wrapper">
+    <div class="order-container">
+      <h1>Order Your Drink</h1>
+      <p class="subtitle">Choose your favorite beverage and place an order online</p>
+
+      <form class="order-form" action="#" method="post">
+        <!-- Beverage Selection -->
+        <label for="drink">Select Your Beverage</label>
+        <select id="drink" name="drink" required>
+          <option value="">-- Choose a drink --</option>
+          <option value="cola">Tea</option>
+          <option value="lemonade">Ginger Tea</option>
+          <option value="icedtea">Coffee</option>
+          <option value="sparkling">Masala Tea/option>
+        <option value="sparkling">Boost</option>
+        <option value="sparkling">Horlicks</option>
+        <option value="sparkling">Badam Milk</option>
+        <option value="sparkling">Hot Chocolate</option>
+
+        <option value="sparkling">Mosambi</option>
+        <option value="sparkling">Orange</option>
+        <option value="sparkling">Watermelon</option>
+         <option value="sparkling">Muskmelon</option>
+          <option value="sparkling">Papaya</option>
+        <option value="sparkling">Pineapple</option>
+
+        <option value="sparkling">Banana</option>
+          <option value="sparkling">Apple</option>
+          <option value="sparkling">Mango</option>
+          <option value="sparkling">Pomegranate</option>
+          <option value="sparkling">Chiku</option>
+          <option value="sparkling">Dragon Fruit</option>
+          <option value="sparkling">Avocado</option>
+        </select>
+
+        <!-- Quantity -->
+        <label for="quantity">Quantity</label>
+        <input type="number" id="quantity" name="quantity" min="1" max="100" value="1" required>
+
+        <!-- Customer Info -->
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" placeholder="John Doe" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="+27 123 456 7890" required>
+
+        <!-- Address -->
+        <label for="address">Delivery Address</label>
+        <textarea id="address" name="address" rows="3" placeholder="123 Main Street, City" required></textarea>
+
+        <!-- Submit -->
+        <button type="submit">Place Order</button>
+      </form>
+    </div>
+
+    <!-- Right side (you can add an image later) -->
+    <div class="order-image">
+  <img src="download (6).jpg" alt="Beverage" />
+    </div>
+  </div>
+</body>
+</html>

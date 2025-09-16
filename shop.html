@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Menu</title>
+   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+  body {
+  font-family: 'Montserrat', sans-serif;
+    background: white;
+    margin: 0;
+    padding: 20px 40px;
+    color: #000;
+  }
+   
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .header {
+  font-family: 'Montserrat', sans-serif;
+    font-weight: bold;
+    font-size: 28px;
+    margin-bottom: 5px;
+    position: relative;
+  }
+  .header .highlight {
+    font-weight: normal;
+    font-size: 16px;
+    position: absolute;
+    top: 4px;
+    left: 90px;
+  }
+ 
+
+  .menu-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+  }
+
+  .left-col, .center-col, .right-col {
+    flex: 1;
+    min-width: 180px;
+  }
+
+  .section-title {
+    font-family: 'Fredericka the Great', cursive;
+    font-weight: bold;
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .item-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .item-list li {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    font-size: 18px;
+  }
+
+  .item-list li .price {
+    color: #61833D; 
+    font-weight: 700;
+    min-width: 30px;
+    text-align: right;
+  }
+
+  /* Signature drink container */
+  .signature-container {
+    position: relative;
+    flex: 1;
+    max-width: 280px;
+    text-align: center;
+  }
+
+  .signature-image {
+  width: 120%;
+  border-radius: 10px;
+}
+
+  .signature-badge {
+    background-color: #61833D;
+    color: white;
+    font-weight: bold;
+  font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    padding: 8px 18px;
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    position: absolute;
+    bottom: 25px;
+    right: 30px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.25);
+    user-select: none;
+  }
+
+  /* Decorative shapes similar to the image behind signature */
+  .decorative-shape {
+    position: absolute;
+    background-color: #E8B748;
+    border-radius: 50% 40% 40% 50% / 60% 70% 50% 40%;
+    z-index: -1;
+    opacity: 0.85;
+  }
+
+  .shape1 {
+    width: 140px;
+    height: 160px;
+    top: 10px;
+    right: 30px;
+  }
+
+  .shape2 {
+    width: 20px;
+    height: 20px;
+    top: 70px;
+    right: 100px;
+    background-color: #61833D;
+    opacity: 0.9;
+  }
+
+  .shape3 {
+    width: 10px;
+    height: 10px;
+    top: 50px;
+    right: 60px;
+    background-color: #61833D;
+  }
+
+  .shape4 {
+    width: 20px;
+    height: 20px;
+    top: 130px;
+    right: 0px;
+    background-color: #61833D;
+  }
+
+  /* Bottom images and shapes */
+  .bottom-row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    align-items: flex-end;
+  }
+
+  .bottom-left {
+    position: relative;
+    flex: 1;
+    max-width: 140px;
+  }
+
+ .bottom-left .orange-drink {
+  width: 150%;
+  border-radius: 8px;
+  position: relative;
+  top: -100px; /* Moves image up by 30px, adjust as needed */
+}
+
+.bottom-left .orange-fruit {
+  position: absolute;
+  bottom: 50px;  /* Changed from -15px to 20px to move it UP */
+  right: -15px;
+  width: 100px;
+}
+
+
+  .bottom-left .green-shape {
+  position: absolute;
+  background-color: #61833D;
+  width: 100px;
+  height: 25px;
+  bottom: 70px; /* <-- Moves shape 30px up from the bottom */
+  left: 0;
+  border-radius: 10px 10px 0 0;
+  opacity: 0.85;
+  z-index: -1;
+}
+
+
+  .bottom-right {
+    position: relative;
+    flex: 1;
+    max-width: 140px;
+    text-align: right;
+  }
+
+.bottom-right .yellow-shape {
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  background-color: #E8B748;
+  border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+  top: -190px;
+  right: 0;
+  opacity: 0.85;
+  z-index: -1;
+}
+
+
+.bottom-right .dragon-fruit {
+  width:200%;          /* increase image size */
+  border-radius: 10px;
+  position: relative;
+  top: -250px;          /* already moving it upward */
+  z-index: 1;           /* keep it above yellow shape */
+}
+
+  /* Green button at bottom center */
+.bottom-button {
+  display: block;
+  max-width: 200px;
+  margin: 0 auto; /* removed top margin */
+  padding: 10px 20px;
+  background-color: #61833D;
+  color: white;
+  font-weight: bold;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 20px;
+  text-align: center;
+  border-radius: 5px;
+  user-select: none;
+  position: relative;
+  top: -300px; /* <-- Moves button up by 40px */
+}
+/* Navbar wrapper */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  background-color: transparent; /* or add a color if needed */
+}
+
+/* Logo styling */
+.logo img {
+  height: 120px;
+  width: auto;
+}
+
+/* Navigation links list */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* Individual nav links */
+.nav-links li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #59b64c; /* green on hover */
+}
+
+/* Contact button */
+.contact-btn {
+  background-color: #59b64c;
+  color: #fff !important;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+
+.contact-btn:hover {
+  background-color: #4ca43f;
+}
+
+
+</style>
+</head>
+<body>
+  <!-- Navbar -->
+<header class="navbar">
+  <div class="logo">
+    <a href="index.html">
+      <img src="Juice_logo___Fresh_juice___Healthy_food___Organic_food_logo___Refreshing_logo___Smoothie_logo___Natural_food___green_food_logo__healthy_food-removebg-preview.png" alt="Logo" />
+    </a>
+  </div>
+  <nav>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="offers.html">Offers</a></li>
+      <li><a href="contact.html" class="btn contact-btn">Contact Us</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+  <div class="container">
+    <div class="header">
+      AT <span class="highlight">JuicyLeaf</span><br />
+      MENU
+    </div>
+    <div class="subheader">DAILY TASTY FOOD</div>
+
+    <div class="menu-row">
+      <div class="left-col">
+        <div class="section-title">HOT DRINKS</div>
+        <ul class="item-list">
+          <li><span>Tea</span> <span class="price">10</span></li>
+          <li><span>Ginger Tea</span> <span class="price">20</span></li>
+          <li><span>Masala Tea</span> <span class="price">20</span></li>
+          <li><span>Coffee</span> <span class="price">20</span></li>
+          <li><span>Boost</span> <span class="price">20</span></li>
+          <li><span>Horlicks</span> <span class="price">20</span></li>
+          <li><span>Badam Milk</span> <span class="price">20</span></li>
+          <li><span>Hot Chocolate</span> <span class="price">45</span></li>
+        </ul>
+
+        <div style="margin-top: 40px;">
+          <div class="section-title">JUICE</div>
+          <ul class="item-list">
+            <li><span>Mosambi</span> <span class="price">40</span></li>
+            <li><span>Orange</span> <span class="price">40</span></li>
+            <li><span>Watermelon</span> <span class="price">40</span></li>
+            <li><span>Muskmelon</span> <span class="price">50</span></li>
+            <li><span>Papaya</span> <span class="price">50</span></li>
+            <li><span>Pineapple</span> <span class="price">50</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="signature-container">
+        <div class="decorative-shape shape1"></div>
+        <div class="decorative-shape shape2"></div>
+        <div class="decorative-shape shape3"></div>
+        <div class="decorative-shape shape4"></div>
+        <img src="CASTLE101__️-removebg-preview.png" alt="Signature Drink" class="signature-image" />
+        <div class="signature-badge">SIGNATURE DRINK</div>
+      </div>
+
+      <div class="right-col">
+        <div class="section-title">FRUITS MILK SHAKE</div>
+        <ul class="item-list">
+          <li><span>Banana</span> <span class="price">60</span></li>
+          <li><span>Apple</span> <span class="price">70</span></li>
+          <li><span>Mango</span> <span class="price">70</span></li>
+          <li><span>Pomegranate</span> <span class="price">70</span></li>
+          <li><span>Chiku</span> <span class="price">70</span></li>
+          <li><span>Dragon fruit</span> <span class="price">80</span></li>
+          <li><span>Avocado</span> <span class="price">80</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="bottom-row">
+      <div class="bottom-left">
+        <img src="Le_Jus_De_Mangue_PNG___Jus_De_Fruit__Le_Jus_De_Mangue_PNG___Jus_Fichier_PNG_et_PSD_pour_le_téléchargement_libre-removebg-preview.png" alt="Orange Juice" class="orange-drink" />
+        <img src="Free_Download_PNG_Transparent__Orange_Png_Png_Free_Download__Oranges_Clipart__Vitamin_C__Orange_Fruit_PNG_Image_For_Free_Download-removebg-preview.png" alt="Orange Fruit" class="orange-fruit" />
+        <div class="green-shape"></div>
+      </div>
+      <div class="bottom-right">
+        <div class="yellow-shape"></div>
+        <img src="A_Juicy_Vibrant_Splash_Of_Dragon_Fruit_Juice__Dragon_Fruit_Splash__Dragon_Fruit__Juice_PNG_Transparent_Image_and_Clipart_for_Free_Download-removebg-preview.png" alt="Dragon Fruit" class="dragon-fruit" />
+      </div>
+    </div>
+
+    <div class="bottom-button">JuicyLeaf</div>
+  </div>
+</body>
+</html>

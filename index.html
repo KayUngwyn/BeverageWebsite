@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JuicyLeaf</title>
+    <link rel="stylesheet" href="styles.css">
+   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+ 
+</head>
+<body>
+    <header class="navbar">
+<div class="logo">
+  <img src="Juice_logo___Fresh_juice___Healthy_food___Organic_food_logo___Refreshing_logo___Smoothie_logo___Natural_food___green_food_logo__healthy_food-removebg-preview.png" alt="Fresh Juice Logo">
+</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="offers.html">Offers</a></li>
+                <li><a href="shop.html">Shop’s</a></li>
+                <a href="contact.html" class="btn contact-btn">Contact Us</a>
+            </ul>
+         </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Fresh, Cold-Pressed Goodness<br> <span>in Every Sip!</span></h1>
+            <p>Welcome to JuicyLeaf — your go-to destination for 100% natural, cold-pressed juices made from real fruits and veggies. No added sugar. No preservatives. Just pure, refreshing nutrition delivered to your door.</p>
+            <a href="order.html" class="btn order-btn">Order Now</a>
+
+            <div class="features">
+    <div><strong><span data-target="25">0</span>+</strong><br>Flavors</div>
+    <div><strong><span data-target="20">0</span>+</strong><br>Experts</div>
+    <div><strong><span data-target="70">0</span>+</strong><br>Shops</div>
+</div>
+
+        </div>
+        <div class="hero-image">
+            <img src="poster-removebg-preview.png" alt="Juice Drink">
+        </div>
+    </section>
+
+    <section class="products">
+  <h2>Explore Our Flavors!</h2>
+  <div class="product-list">
+    <div class="product-card">
+      <img src="download__4_-removebg-preview.png" alt="Orange Juice">
+      <h3>Frost Brew</h3>
+      <p>Frost Brew is your ultimate chill companion — smooth, bold coffee brewed fresh and poured over ice for that perfect refreshing kick.</p>
+    </div>
+
+    <div class="product-card">
+      <img src="A_cup_of_taro_latte-removebg-preview.png" alt="Green Juice">
+      <h3>Violet Velvet</h3>
+      <p>Indulge in the silky sweetness of Violet Velvet — a creamy, dreamy milkshake bursting with luscious purple flavors.</p>
+    </div>
+
+    <div class="product-card">
+      <img src="Ice_lemon_tea_in_plastic_glass___Premium_AI-generated_image-removebg-preview.png" alt="Berry Blast">
+      <h3>Iced Lemon Tea</h3>
+      <p>Cool down with the zesty refreshment of our Iced Lemon Tea — a perfectly brewed tea infused with bright, tangy lemon.</p>
+    </div>
+
+    <div class="product-card">
+      <img src="Raspberry_drink_in_a_plastic_cup___Premium_AI-generated_PSD-removebg-preview.png" alt="Berry Blast">
+      <h3>Berry Blast</h3>
+      <p>Burst into a wave of flavor with Berry Blast — a cool, invigorating blend of juicy berries and crisp refreshment that awakens your taste buds.</p>
+    </div>
+    <div class="product-card">
+      <img src="download__5_-removebg-preview.png" alt="Berry Blast">
+      <h3>Lemon Zing</h3>
+      <p>emon Zing delivers a lively sparkle of crisp lemon flavor blended perfectly with refreshing fizz.</p>
+    </div> 
+  </div>
+</section>
+
+<section class="process">
+  <h2>How It Works</h2>
+  <div class="steps">
+    <div class="step">
+      <div class="step-number">1</div>
+      <h3>Choose Your Flavor</h3>
+      <p>Pick from our wide range of fresh, natural juices.</p>
+    </div>
+    <div class="step">
+      <div class="step-number">2</div>
+      <h3>We Cold-Press It</h3>
+      <p>Our juices are cold-pressed to keep all nutrients intact.</p>
+    </div>
+    <div class="step">
+      <div class="step-number">3</div>
+      <h3>Place Your Order</h3>
+      <p>Order easily online and choose your preferred pickup or delivery option.</p>
+    </div>
+  </div>
+</section>
+    <script>
+  const counters = document.querySelectorAll('.features strong span');
+  const speed = 50;
+
+  counters.forEach(counter => {
+    const updateCount = () => {
+      const target = +counter.getAttribute('data-target');
+      const count = +counter.innerText;
+
+      const increment = Math.ceil(target / speed);
+
+      if (count < target) {
+        counter.innerText = count + increment;
+        setTimeout(updateCount, 30);
+      } else {
+        counter.innerText = target;
+      }
+    };
+
+    updateCount();
+  });
+</script>
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <h3>JuicyLeaf</h3>
+      <p>Fresh, natural, cold-pressed juices delivered or ready for pickup. Stay healthy and refreshed with JuicyLeaf!</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="contact.html">Contact</a></li>
+       </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p>Email: support@juicyleaf.com</p>
+      <p>Phone: +27 234 5671</p>
+      <p>Address: 123 Fresh St, Juice City, Cape Town</p>
+    </div>
+
+   
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 JuicyLeaf. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
